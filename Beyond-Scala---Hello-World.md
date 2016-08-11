@@ -24,3 +24,4 @@
 
 * Basics of Scala : http://www.slideshare.net/GiampaoloTrapasso/scala101-first-steps-with-scala 
 * Scala Deep Dive : http://www.artima.com/pins1ed/next-steps-in-scala.html 
+* Don't use Actors for Concurrency : https://www.chrisstucchio.com/blog/2013/actors_vs_futures.html
